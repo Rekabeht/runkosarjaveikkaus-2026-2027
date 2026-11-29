@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T23:36:34Z",
+  "updated": "2026-11-29T23:59:11Z",
   "season": "2026-2027",
   "tournament": "runkosarja",
   "source": "https://liiga.fi/api/v2/teams/stats?seasonFrom=2027&seasonTo=2027&tournament=runkosarja&dataType=standings",
@@ -81,6 +81,20 @@
     },
     {
       "rank": 6,
+      "team": "TPS",
+      "teamId": 651304385,
+      "games": 27,
+      "wins": 12,
+      "ties": 5,
+      "losses": 10,
+      "bonusPoints": 3,
+      "points": 44,
+      "goalsFor": 78,
+      "goalsAgainst": 76,
+      "goalDifference": 2
+    },
+    {
+      "rank": 7,
       "team": "Ässät",
       "teamId": 679171680,
       "games": 27,
@@ -92,20 +106,6 @@
       "goalsFor": 63,
       "goalsAgainst": 69,
       "goalDifference": -6
-    },
-    {
-      "rank": 7,
-      "team": "TPS",
-      "teamId": 651304385,
-      "games": 26,
-      "wins": 11,
-      "ties": 5,
-      "losses": 10,
-      "bonusPoints": 3,
-      "points": 41,
-      "goalsFor": 74,
-      "goalsAgainst": 74,
-      "goalDifference": 0
     },
     {
       "rank": 8,
@@ -195,15 +195,15 @@
       "rank": 14,
       "team": "Sport",
       "teamId": 626537494,
-      "games": 25,
+      "games": 26,
       "wins": 7,
       "ties": 8,
-      "losses": 10,
+      "losses": 11,
       "bonusPoints": 4,
       "points": 33,
-      "goalsFor": 52,
-      "goalsAgainst": 68,
-      "goalDifference": -16
+      "goalsFor": 54,
+      "goalsAgainst": 72,
+      "goalDifference": -18
     },
     {
       "rank": 15,
