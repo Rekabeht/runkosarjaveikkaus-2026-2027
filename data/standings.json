@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T23:59:11Z",
+  "updated": "2026-12-02T15:02:05Z",
   "season": "2026-2027",
   "tournament": "runkosarja",
   "source": "https://liiga.fi/api/v2/teams/stats?seasonFrom=2027&seasonTo=2027&tournament=runkosarja&dataType=standings",
@@ -53,6 +53,20 @@
     },
     {
       "rank": 4,
+      "team": "Jukurit",
+      "teamId": 292293444,
+      "games": 29,
+      "wins": 12,
+      "ties": 7,
+      "losses": 10,
+      "bonusPoints": 5,
+      "points": 48,
+      "goalsFor": 71,
+      "goalsAgainst": 62,
+      "goalDifference": 9
+    },
+    {
+      "rank": 5,
       "team": "SaiPa",
       "teamId": 933686567,
       "games": 24,
@@ -64,20 +78,6 @@
       "goalsFor": 77,
       "goalsAgainst": 54,
       "goalDifference": 23
-    },
-    {
-      "rank": 5,
-      "team": "Jukurit",
-      "teamId": 292293444,
-      "games": 28,
-      "wins": 11,
-      "ties": 7,
-      "losses": 10,
-      "bonusPoints": 5,
-      "points": 45,
-      "goalsFor": 67,
-      "goalsAgainst": 60,
-      "goalDifference": 7
     },
     {
       "rank": 6,
@@ -167,15 +167,15 @@
       "rank": 12,
       "team": "HPK",
       "teamId": 55786244,
-      "games": 25,
+      "games": 26,
       "wins": 9,
       "ties": 3,
-      "losses": 13,
+      "losses": 14,
       "bonusPoints": 3,
       "points": 33,
-      "goalsFor": 56,
-      "goalsAgainst": 66,
-      "goalDifference": -10
+      "goalsFor": 58,
+      "goalsAgainst": 70,
+      "goalDifference": -12
     },
     {
       "rank": 13,
