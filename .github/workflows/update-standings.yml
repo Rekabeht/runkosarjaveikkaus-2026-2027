@@ -1,14 +1,8 @@
+
 name: Päivitä Liiga-sarjataulukko
 
 on:
   workflow_dispatch:
-  schedule:
-    - cron: "7 20 * * *"
-      timezone: "Europe/Helsinki"
-    - cron: "37 21 * * *"
-      timezone: "Europe/Helsinki"
-    - cron: "37 22 * * *"
-      timezone: "Europe/Helsinki"
 
 permissions:
   contents: write
