@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T17:52:49Z",
+  "updated": "2026-12-03T19:37:18Z",
   "season": "2026-2027",
   "tournament": "runkosarja",
   "source": "https://liiga.fi/api/v2/teams/stats?seasonFrom=2027&seasonTo=2027&tournament=runkosarja&dataType=standings",
@@ -41,15 +41,15 @@
       "rank": 3,
       "team": "JYP",
       "teamId": 219244634,
-      "games": 25,
+      "games": 26,
       "wins": 15,
       "ties": 5,
-      "losses": 5,
+      "losses": 6,
       "bonusPoints": 3,
       "points": 53,
-      "goalsFor": 84,
-      "goalsAgainst": 62,
-      "goalDifference": 22
+      "goalsFor": 85,
+      "goalsAgainst": 65,
+      "goalDifference": 20
     },
     {
       "rank": 4,
@@ -151,6 +151,20 @@
     },
     {
       "rank": 11,
+      "team": "Tappara",
+      "teamId": 362185137,
+      "games": 26,
+      "wins": 9,
+      "ties": 7,
+      "losses": 10,
+      "bonusPoints": 2,
+      "points": 36,
+      "goalsFor": 63,
+      "goalsAgainst": 66,
+      "goalDifference": -3
+    },
+    {
+      "rank": 12,
       "team": "Pelicans",
       "teamId": 875886777,
       "games": 26,
@@ -164,7 +178,7 @@
       "goalDifference": 3
     },
     {
-      "rank": 12,
+      "rank": 13,
       "team": "KalPa",
       "teamId": 859884935,
       "games": 26,
@@ -178,7 +192,7 @@
       "goalDifference": -7
     },
     {
-      "rank": 13,
+      "rank": 14,
       "team": "HPK",
       "teamId": 55786244,
       "games": 27,
@@ -190,20 +204,6 @@
       "goalsFor": 62,
       "goalsAgainst": 75,
       "goalDifference": -13
-    },
-    {
-      "rank": 14,
-      "team": "Tappara",
-      "teamId": 362185137,
-      "games": 25,
-      "wins": 8,
-      "ties": 7,
-      "losses": 10,
-      "bonusPoints": 2,
-      "points": 33,
-      "goalsFor": 60,
-      "goalsAgainst": 65,
-      "goalDifference": -5
     },
     {
       "rank": 15,
