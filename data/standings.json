@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T19:37:16Z",
+  "updated": "2026-12-04T20:37:19Z",
   "season": "2026-2027",
   "tournament": "runkosarja",
   "source": "https://liiga.fi/api/v2/teams/stats?seasonFrom=2027&seasonTo=2027&tournament=runkosarja&dataType=standings",
@@ -13,15 +13,15 @@
       "rank": 1,
       "team": "Lukko",
       "teamId": 624554857,
-      "games": 27,
-      "wins": 18,
+      "games": 28,
+      "wins": 19,
       "ties": 4,
       "losses": 5,
       "bonusPoints": 3,
-      "points": 61,
-      "goalsFor": 86,
+      "points": 64,
+      "goalsFor": 92,
       "goalsAgainst": 55,
-      "goalDifference": 31
+      "goalDifference": 37
     },
     {
       "rank": 2,
@@ -109,6 +109,20 @@
     },
     {
       "rank": 8,
+      "team": "HIFK",
+      "teamId": 168761288,
+      "games": 27,
+      "wins": 11,
+      "ties": 7,
+      "losses": 9,
+      "bonusPoints": 3,
+      "points": 43,
+      "goalsFor": 76,
+      "goalsAgainst": 73,
+      "goalDifference": 3
+    },
+    {
+      "rank": 9,
       "team": "K-Espoo",
       "teamId": 1368624751,
       "games": 28,
@@ -122,32 +136,18 @@
       "goalDifference": 12
     },
     {
-      "rank": 9,
-      "team": "HIFK",
-      "teamId": 168761288,
-      "games": 26,
-      "wins": 10,
-      "ties": 7,
-      "losses": 9,
-      "bonusPoints": 3,
-      "points": 40,
-      "goalsFor": 72,
-      "goalsAgainst": 73,
-      "goalDifference": -1
-    },
-    {
       "rank": 10,
       "team": "Kärpät",
       "teamId": 495643563,
-      "games": 28,
+      "games": 29,
       "wins": 9,
       "ties": 9,
-      "losses": 10,
+      "losses": 11,
       "bonusPoints": 4,
       "points": 40,
       "goalsFor": 76,
-      "goalsAgainst": 85,
-      "goalDifference": -9
+      "goalsAgainst": 91,
+      "goalDifference": -15
     },
     {
       "rank": 11,
@@ -237,15 +237,15 @@
       "rank": 17,
       "team": "KooKoo",
       "teamId": 461765763,
-      "games": 27,
+      "games": 28,
       "wins": 3,
       "ties": 4,
-      "losses": 20,
+      "losses": 21,
       "bonusPoints": 2,
       "points": 15,
       "goalsFor": 61,
-      "goalsAgainst": 111,
-      "goalDifference": -50
+      "goalsAgainst": 115,
+      "goalDifference": -54
     }
   ]
 }
