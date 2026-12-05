@@ -2,7 +2,7 @@
   "season": "2026-2027",
   "team": "Jokerit",
   "teamId": "238306801:jokerit",
-  "updated": "2026-12-05T18:46:20.956763+00:00",
+  "updated": "2026-12-05T19:01:21.820472+00:00",
   "games": [
     {
       "id": 2701280,
@@ -9413,11 +9413,11 @@
       "awayTeam": "Jokerit",
       "homeTeamId": "875886777:pelicans",
       "awayTeamId": "238306801:jokerit",
-      "homeGoals": 4,
+      "homeGoals": 5,
       "awayGoals": 2,
       "started": true,
-      "ended": false,
-      "finishedType": "ACTIVE_OR_NOT_STARTED",
+      "ended": true,
+      "finishedType": "ENDED_DURING_REGULAR_GAME_TIME",
       "finishLabel": "",
       "rink": "Lahden jäähalli",
       "city": "LAHTI",
