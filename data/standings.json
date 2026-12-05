@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T18:37:20Z",
+  "updated": "2026-12-05T19:37:17Z",
   "season": "2026-2027",
   "tournament": "runkosarja",
   "source": "https://liiga.fi/api/v2/teams/stats?seasonFrom=2027&seasonTo=2027&tournament=runkosarja&dataType=standings",
@@ -111,15 +111,15 @@
       "rank": 8,
       "team": "Ässät",
       "teamId": 679171680,
-      "games": 29,
+      "games": 30,
       "wins": 13,
       "ties": 3,
-      "losses": 13,
+      "losses": 14,
       "bonusPoints": 1,
       "points": 43,
-      "goalsFor": 64,
-      "goalsAgainst": 74,
-      "goalDifference": -10
+      "goalsFor": 67,
+      "goalsAgainst": 78,
+      "goalDifference": -11
     },
     {
       "rank": 9,
@@ -151,6 +151,34 @@
     },
     {
       "rank": 11,
+      "team": "Pelicans",
+      "teamId": 875886777,
+      "games": 27,
+      "wins": 11,
+      "ties": 4,
+      "losses": 12,
+      "bonusPoints": 1,
+      "points": 38,
+      "goalsFor": 72,
+      "goalsAgainst": 66,
+      "goalDifference": 6
+    },
+    {
+      "rank": 12,
+      "team": "KalPa",
+      "teamId": 859884935,
+      "games": 28,
+      "wins": 11,
+      "ties": 4,
+      "losses": 13,
+      "bonusPoints": 0,
+      "points": 37,
+      "goalsFor": 70,
+      "goalsAgainst": 77,
+      "goalDifference": -7
+    },
+    {
+      "rank": 13,
       "team": "HPK",
       "teamId": 55786244,
       "games": 28,
@@ -164,7 +192,7 @@
       "goalDifference": -11
     },
     {
-      "rank": 12,
+      "rank": 14,
       "team": "Tappara",
       "teamId": 362185137,
       "games": 27,
@@ -178,21 +206,7 @@
       "goalDifference": -5
     },
     {
-      "rank": 13,
-      "team": "Pelicans",
-      "teamId": 875886777,
-      "games": 26,
-      "wins": 10,
-      "ties": 4,
-      "losses": 12,
-      "bonusPoints": 1,
-      "points": 35,
-      "goalsFor": 67,
-      "goalsAgainst": 64,
-      "goalDifference": 3
-    },
-    {
-      "rank": 14,
+      "rank": 15,
       "team": "Sport",
       "teamId": 626537494,
       "games": 28,
@@ -206,32 +220,18 @@
       "goalDifference": -20
     },
     {
-      "rank": 15,
-      "team": "KalPa",
-      "teamId": 859884935,
-      "games": 27,
-      "wins": 10,
-      "ties": 4,
-      "losses": 13,
-      "bonusPoints": 0,
-      "points": 34,
-      "goalsFor": 66,
-      "goalsAgainst": 74,
-      "goalDifference": -8
-    },
-    {
       "rank": 16,
       "team": "Jokerit",
       "teamId": 238306801,
-      "games": 27,
+      "games": 28,
       "wins": 6,
       "ties": 7,
-      "losses": 14,
+      "losses": 15,
       "bonusPoints": 2,
       "points": 27,
-      "goalsFor": 68,
-      "goalsAgainst": 87,
-      "goalDifference": -19
+      "goalsFor": 70,
+      "goalsAgainst": 92,
+      "goalDifference": -22
     },
     {
       "rank": 17,
