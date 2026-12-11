@@ -2,7 +2,7 @@
   "season": "2026-2027",
   "team": "Jokerit",
   "teamId": "238306801:jokerit",
-  "updated": "2026-12-11T18:31:22.390145+00:00",
+  "updated": "2026-12-11T18:46:22.317583+00:00",
   "games": [
     {
       "id": 2701280,
@@ -10104,7 +10104,7 @@
       "awayTeam": "Jokerit",
       "homeTeamId": "219244634:jyp",
       "awayTeamId": "238306801:jokerit",
-      "homeGoals": 0,
+      "homeGoals": 1,
       "awayGoals": 1,
       "started": true,
       "ended": false,
