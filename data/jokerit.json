@@ -2,7 +2,7 @@
   "season": "2026-2027",
   "team": "Jokerit",
   "teamId": "238306801:jokerit",
-  "updated": "2026-12-16T18:46:31.814922+00:00",
+  "updated": "2026-12-16T19:01:27.291947+00:00",
   "games": [
     {
       "id": 2701280,
@@ -10807,10 +10807,10 @@
       "homeTeamId": "238306801:jokerit",
       "awayTeamId": "624554857:lukko",
       "homeGoals": 1,
-      "awayGoals": 2,
+      "awayGoals": 3,
       "started": true,
-      "ended": false,
-      "finishedType": "ACTIVE_OR_NOT_STARTED",
+      "ended": true,
+      "finishedType": "ENDED_DURING_REGULAR_GAME_TIME",
       "finishLabel": "",
       "rink": "Helsinki Areena",
       "city": "HELSINKI",
