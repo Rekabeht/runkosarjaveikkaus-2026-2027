@@ -2,7 +2,7 @@
   "season": "2026-2027",
   "team": "Jokerit",
   "teamId": "238306801:jokerit",
-  "updated": "2026-12-16T16:16:21.115941+00:00",
+  "updated": "2026-12-16T16:31:20.697662+00:00",
   "games": [
     {
       "id": 2701280,
@@ -10808,7 +10808,7 @@
       "awayTeamId": "624554857:lukko",
       "homeGoals": 0,
       "awayGoals": 0,
-      "started": false,
+      "started": true,
       "ended": false,
       "finishedType": "ACTIVE_OR_NOT_STARTED",
       "finishLabel": "",
