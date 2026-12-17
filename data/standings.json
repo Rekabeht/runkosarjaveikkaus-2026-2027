@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T19:37:16Z",
+  "updated": "2026-12-17T19:37:26Z",
   "season": "2026-2027",
   "tournament": "runkosarja",
   "source": "https://liiga.fi/api/v2/teams/stats?seasonFrom=2027&seasonTo=2027&tournament=runkosarja&dataType=standings",
@@ -27,15 +27,15 @@
       "rank": 2,
       "team": "Ilves",
       "teamId": 951626834,
-      "games": 33,
+      "games": 34,
       "wins": 18,
       "ties": 7,
-      "losses": 8,
+      "losses": 9,
       "bonusPoints": 5,
       "points": 66,
       "goalsFor": 97,
-      "goalsAgainst": 66,
-      "goalDifference": 31
+      "goalsAgainst": 69,
+      "goalDifference": 28
     },
     {
       "rank": 3,
@@ -95,6 +95,20 @@
     },
     {
       "rank": 7,
+      "team": "K-Espoo",
+      "teamId": 1368624751,
+      "games": 34,
+      "wins": 13,
+      "ties": 9,
+      "losses": 12,
+      "bonusPoints": 3,
+      "points": 51,
+      "goalsFor": 100,
+      "goalsAgainst": 87,
+      "goalDifference": 13
+    },
+    {
+      "rank": 8,
       "team": "Ässät",
       "teamId": 679171680,
       "games": 33,
@@ -108,21 +122,21 @@
       "goalDifference": -9
     },
     {
-      "rank": 8,
-      "team": "K-Espoo",
-      "teamId": 1368624751,
+      "rank": 9,
+      "team": "Kärpät",
+      "teamId": 495643563,
       "games": 33,
-      "wins": 13,
-      "ties": 8,
-      "losses": 12,
-      "bonusPoints": 2,
-      "points": 49,
-      "goalsFor": 97,
-      "goalsAgainst": 85,
-      "goalDifference": 12
+      "wins": 11,
+      "ties": 11,
+      "losses": 11,
+      "bonusPoints": 4,
+      "points": 48,
+      "goalsFor": 89,
+      "goalsAgainst": 102,
+      "goalDifference": -13
     },
     {
-      "rank": 9,
+      "rank": 10,
       "team": "HPK",
       "teamId": 55786244,
       "games": 32,
@@ -134,20 +148,6 @@
       "goalsFor": 78,
       "goalsAgainst": 80,
       "goalDifference": -2
-    },
-    {
-      "rank": 10,
-      "team": "Kärpät",
-      "teamId": 495643563,
-      "games": 32,
-      "wins": 11,
-      "ties": 10,
-      "losses": 11,
-      "bonusPoints": 4,
-      "points": 47,
-      "goalsFor": 87,
-      "goalsAgainst": 99,
-      "goalDifference": -12
     },
     {
       "rank": 11,
@@ -237,15 +237,15 @@
       "rank": 17,
       "team": "KooKoo",
       "teamId": 461765763,
-      "games": 32,
-      "wins": 4,
+      "games": 33,
+      "wins": 5,
       "ties": 5,
       "losses": 23,
       "bonusPoints": 2,
-      "points": 19,
-      "goalsFor": 71,
+      "points": 22,
+      "goalsFor": 74,
       "goalsAgainst": 128,
-      "goalDifference": -57
+      "goalDifference": -54
     }
   ]
 }
