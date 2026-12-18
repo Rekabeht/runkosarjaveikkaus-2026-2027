@@ -2,7 +2,7 @@
   "season": "2026-2027",
   "team": "Jokerit",
   "teamId": "238306801:jokerit",
-  "updated": "2026-12-18T19:16:40.874893+00:00",
+  "updated": "2026-12-18T19:31:27.686527+00:00",
   "games": [
     {
       "id": 2701280,
@@ -11157,11 +11157,11 @@
       "awayTeam": "Jokerit",
       "homeTeamId": "292293444:jukurit",
       "awayTeamId": "238306801:jokerit",
-      "homeGoals": 3,
+      "homeGoals": 4,
       "awayGoals": 5,
       "started": true,
-      "ended": false,
-      "finishedType": "ACTIVE_OR_NOT_STARTED",
+      "ended": true,
+      "finishedType": "ENDED_DURING_REGULAR_GAME_TIME",
       "finishLabel": "",
       "rink": "Mikkelin jäähalli",
       "city": "MIKKELI",
