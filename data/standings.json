@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T19:37:21Z",
+  "updated": "2026-12-18T20:37:24Z",
   "season": "2026-2027",
   "tournament": "runkosarja",
   "source": "https://liiga.fi/api/v2/teams/stats?seasonFrom=2027&seasonTo=2027&tournament=runkosarja&dataType=standings",
@@ -167,15 +167,15 @@
       "rank": 12,
       "team": "Tappara",
       "teamId": 362185137,
-      "games": 30,
+      "games": 31,
       "wins": 12,
-      "ties": 7,
+      "ties": 8,
       "losses": 11,
       "bonusPoints": 2,
-      "points": 45,
-      "goalsFor": 77,
-      "goalsAgainst": 75,
-      "goalDifference": 2
+      "points": 46,
+      "goalsFor": 78,
+      "goalsAgainst": 77,
+      "goalDifference": 1
     },
     {
       "rank": 13,
@@ -195,15 +195,15 @@
       "rank": 14,
       "team": "KalPa",
       "teamId": 859884935,
-      "games": 32,
+      "games": 33,
       "wins": 12,
-      "ties": 5,
+      "ties": 6,
       "losses": 15,
-      "bonusPoints": 1,
-      "points": 42,
-      "goalsFor": 80,
-      "goalsAgainst": 87,
-      "goalDifference": -7
+      "bonusPoints": 2,
+      "points": 44,
+      "goalsFor": 82,
+      "goalsAgainst": 88,
+      "goalDifference": -6
     },
     {
       "rank": 15,
