@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T18:37:21Z",
+  "updated": "2026-12-21T19:37:23Z",
   "season": "2026-2027",
   "tournament": "runkosarja",
   "source": "https://liiga.fi/api/v2/teams/stats?seasonFrom=2027&seasonTo=2027&tournament=runkosarja&dataType=standings",
@@ -137,6 +137,20 @@
     },
     {
       "rank": 10,
+      "team": "Tappara",
+      "teamId": 362185137,
+      "games": 33,
+      "wins": 13,
+      "ties": 9,
+      "losses": 11,
+      "bonusPoints": 2,
+      "points": 50,
+      "goalsFor": 83,
+      "goalsAgainst": 82,
+      "goalDifference": 1
+    },
+    {
+      "rank": 11,
       "team": "Ässät",
       "teamId": 679171680,
       "games": 35,
@@ -148,20 +162,6 @@
       "goalsFor": 78,
       "goalsAgainst": 92,
       "goalDifference": -14
-    },
-    {
-      "rank": 11,
-      "team": "Tappara",
-      "teamId": 362185137,
-      "games": 32,
-      "wins": 13,
-      "ties": 8,
-      "losses": 11,
-      "bonusPoints": 2,
-      "points": 49,
-      "goalsFor": 81,
-      "goalsAgainst": 79,
-      "goalDifference": 2
     },
     {
       "rank": 12,
@@ -209,15 +209,15 @@
       "rank": 15,
       "team": "Sport",
       "teamId": 626537494,
-      "games": 32,
+      "games": 33,
       "wins": 8,
-      "ties": 10,
+      "ties": 11,
       "losses": 14,
-      "bonusPoints": 5,
-      "points": 39,
-      "goalsFor": 63,
-      "goalsAgainst": 88,
-      "goalDifference": -25
+      "bonusPoints": 6,
+      "points": 41,
+      "goalsFor": 66,
+      "goalsAgainst": 90,
+      "goalDifference": -24
     },
     {
       "rank": 16,
