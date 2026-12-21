@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T18:37:26Z",
+  "updated": "2026-12-21T18:37:21Z",
   "season": "2026-2027",
   "tournament": "runkosarja",
   "source": "https://liiga.fi/api/v2/teams/stats?seasonFrom=2027&seasonTo=2027&tournament=runkosarja&dataType=standings",
@@ -95,6 +95,20 @@
     },
     {
       "rank": 7,
+      "team": "Kärpät",
+      "teamId": 495643563,
+      "games": 35,
+      "wins": 12,
+      "ties": 12,
+      "losses": 11,
+      "bonusPoints": 5,
+      "points": 53,
+      "goalsFor": 94,
+      "goalsAgainst": 104,
+      "goalDifference": -10
+    },
+    {
+      "rank": 8,
       "team": "HIFK",
       "teamId": 168761288,
       "games": 33,
@@ -108,32 +122,18 @@
       "goalDifference": 4
     },
     {
-      "rank": 8,
+      "rank": 9,
       "team": "TPS",
       "teamId": 651304385,
-      "games": 33,
+      "games": 34,
       "wins": 14,
       "ties": 6,
-      "losses": 13,
+      "losses": 14,
       "bonusPoints": 4,
       "points": 52,
-      "goalsFor": 91,
-      "goalsAgainst": 93,
-      "goalDifference": -2
-    },
-    {
-      "rank": 9,
-      "team": "Kärpät",
-      "teamId": 495643563,
-      "games": 34,
-      "wins": 11,
-      "ties": 12,
-      "losses": 11,
-      "bonusPoints": 5,
-      "points": 50,
-      "goalsFor": 91,
-      "goalsAgainst": 103,
-      "goalDifference": -12
+      "goalsFor": 92,
+      "goalsAgainst": 96,
+      "goalDifference": -4
     },
     {
       "rank": 10,
