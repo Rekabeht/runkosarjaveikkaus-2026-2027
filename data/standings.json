@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T18:37:36Z",
+  "updated": "2026-12-28T18:37:21Z",
   "season": "2026-2027",
   "tournament": "runkosarja",
   "source": "https://liiga.fi/api/v2/teams/stats?seasonFrom=2027&seasonTo=2027&tournament=runkosarja&dataType=standings",
@@ -95,20 +95,34 @@
     },
     {
       "rank": 7,
-      "team": "K-Espoo",
-      "teamId": 1368624751,
-      "games": 36,
+      "team": "Tappara",
+      "teamId": 362185137,
+      "games": 35,
       "wins": 14,
-      "ties": 9,
-      "losses": 13,
+      "ties": 10,
+      "losses": 11,
       "bonusPoints": 3,
-      "points": 54,
-      "goalsFor": 105,
-      "goalsAgainst": 92,
-      "goalDifference": 13
+      "points": 55,
+      "goalsFor": 92,
+      "goalsAgainst": 87,
+      "goalDifference": 5
     },
     {
       "rank": 8,
+      "team": "K-Espoo",
+      "teamId": 1368624751,
+      "games": 37,
+      "wins": 14,
+      "ties": 9,
+      "losses": 14,
+      "bonusPoints": 3,
+      "points": 54,
+      "goalsFor": 108,
+      "goalsAgainst": 98,
+      "goalDifference": 10
+    },
+    {
+      "rank": 9,
       "team": "TPS",
       "teamId": 651304385,
       "games": 35,
@@ -122,7 +136,7 @@
       "goalDifference": -3
     },
     {
-      "rank": 9,
+      "rank": 10,
       "team": "Kärpät",
       "teamId": 495643563,
       "games": 36,
@@ -134,20 +148,6 @@
       "goalsFor": 95,
       "goalsAgainst": 109,
       "goalDifference": -14
-    },
-    {
-      "rank": 10,
-      "team": "Tappara",
-      "teamId": 362185137,
-      "games": 34,
-      "wins": 13,
-      "ties": 10,
-      "losses": 11,
-      "bonusPoints": 3,
-      "points": 52,
-      "goalsFor": 86,
-      "goalsAgainst": 84,
-      "goalDifference": 2
     },
     {
       "rank": 11,
