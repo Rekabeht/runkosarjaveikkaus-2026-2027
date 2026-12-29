@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T19:37:23Z",
+  "updated": "2026-12-29T18:37:24Z",
   "season": "2026-2027",
   "tournament": "runkosarja",
   "source": "https://liiga.fi/api/v2/teams/stats?seasonFrom=2027&seasonTo=2027&tournament=runkosarja&dataType=standings",
@@ -69,15 +69,15 @@
       "rank": 5,
       "team": "Jukurit",
       "teamId": 292293444,
-      "games": 36,
+      "games": 37,
       "wins": 15,
-      "ties": 8,
+      "ties": 9,
       "losses": 13,
-      "bonusPoints": 6,
-      "points": 59,
-      "goalsFor": 94,
-      "goalsAgainst": 85,
-      "goalDifference": 9
+      "bonusPoints": 7,
+      "points": 61,
+      "goalsFor": 99,
+      "goalsAgainst": 89,
+      "goalDifference": 10
     },
     {
       "rank": 6,
@@ -153,15 +153,15 @@
       "rank": 11,
       "team": "Ässät",
       "teamId": 679171680,
-      "games": 36,
+      "games": 37,
       "wins": 15,
-      "ties": 4,
+      "ties": 5,
       "losses": 17,
       "bonusPoints": 1,
-      "points": 50,
-      "goalsFor": 82,
-      "goalsAgainst": 97,
-      "goalDifference": -15
+      "points": 51,
+      "goalsFor": 86,
+      "goalsAgainst": 102,
+      "goalDifference": -16
     },
     {
       "rank": 12,
