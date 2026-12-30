@@ -2,7 +2,7 @@
   "season": "2026-2027",
   "team": "Jokerit",
   "teamId": "238306801:jokerit",
-  "updated": "2026-12-30T19:01:29.144172+00:00",
+  "updated": "2026-12-30T19:16:41.885009+00:00",
   "games": [
     {
       "id": 2701280,
@@ -12564,9 +12564,9 @@
       "homeGoals": 2,
       "awayGoals": 3,
       "started": true,
-      "ended": false,
-      "finishedType": "ACTIVE_OR_NOT_STARTED",
-      "finishLabel": "",
+      "ended": true,
+      "finishedType": "ENDED_DURING_WINNING_SHOT_COMPETITION",
+      "finishLabel": "VL",
       "rink": "Kouvolan jäähalli",
       "city": "KOUVOLA",
       "lineupPublished": true,
