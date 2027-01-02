@@ -2,7 +2,7 @@
   "season": "2026-2027",
   "team": "Jokerit",
   "teamId": "238306801:jokerit",
-  "updated": "2027-01-02T14:46:37.306187+00:00",
+  "updated": "2027-01-02T15:01:24.593009+00:00",
   "games": [
     {
       "id": 2701280,
@@ -12914,7 +12914,7 @@
       "awayTeamId": "859884935:kalpa",
       "homeGoals": 0,
       "awayGoals": 0,
-      "started": false,
+      "started": true,
       "ended": false,
       "finishedType": "ACTIVE_OR_NOT_STARTED",
       "finishLabel": "",
